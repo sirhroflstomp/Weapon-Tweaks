@@ -3,7 +3,7 @@
 Attachment compatibility tweaks, Saiga-12 and MP-133 barrels, and compact weapons in the pistol slot, for SPT 5.0.x.
 
 - Velociraptor .300: AKM and AK-74 dust covers
-- Glock 18C: Glock 17 and 19X attachments, and foregrips on its rail, FD917 suppressor or UM3 mount (a foregrip or a tactical device, not both). The AFG, SE-5 and SI Cobra only fit on the FD917
+- Glock 18C: Glock 17 and 19X attachments, foregrips on its rail, FD917 suppressor or UM3 mount (a foregrip or a tactical device, not both). 
 - AA-12: 12 gauge muzzle devices (some only through their adapter), and a suppressed firing sound
 - Mossberg 590A1: Salvo 12 choke adapter, Remington Tactical Choke and ME Cylinder adapter
 - M870: every barrel takes the ME Cylinder adapter, Remington Tactical Choke and Salvo 12 choke adapter
@@ -26,7 +26,7 @@ Attachment compatibility tweaks, Saiga-12 and MP-133 barrels, and compact weapon
   Also the MP-133, MP-153 and MP-155 with a 355mm barrel, the 4-shell magazine and a pistol grip without a stock on it.
 - Kobra EKP-1S-03 (dovetail): takes the Kobra sight shade.
 - PB: takes PM grips.
-- 9A-91 and VSK-94: shared grip and stocks; the VSK-94 stock cannot be combined with the 9A-91 stock or grip
+- 9A-91 and VSK-94: shared grip and stocks
 - 9A-91 suppressor: 6P29M and B-3 mount combo in its own slot; 6P29M turned to sit correctly
 - On the 9A-91 the VSK-94 stock goes in the grip slot; on the VSK-94 the 9A-91 stock uses the normal stock slot
 - 9A-91 and VSK-94: general purpose 9x19 muzzle devices and suppressors, and the Yankee Hill Annihilator
