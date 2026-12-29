@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <!-- SPT 5.0: IL2CPP game, BepInEx 6, .NET 10. References come from the installed game. -->
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <LangVersion>preview</LangVersion>
+        <AssemblyName>sirhroflstomp-WeaponTweaks</AssemblyName>
+        <Version>1.0.0</Version>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <DebugType>none</DebugType>
+        <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+        <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <GenerateDependencyFile>false</GenerateDependencyFile>
+        <NoWarn>$(NoWarn);CS0436;CS1701;CS1702</NoWarn>
+        <TarkovDir Condition="'$(TarkovDir)' == ''">$(MSBuildThisFileDirectory)..\..\..\</TarkovDir>
+        <InteropDir>$(TarkovDir)BepInEx\interop\</InteropDir>
+        <CoreDir>$(TarkovDir)BepInEx\core\</CoreDir>
+        <SptDir>$(TarkovDir)BepInEx\plugins\sptushonka\</SptDir>
+    </PropertyGroup>
+    <ItemGroup>
+        <Reference Include="$(InteropDir)*.dll" Exclude="$(InteropDir)Newtonsoft.Json.dll;$(InteropDir)__Generated.dll" Private="false" />
+        <Reference Include="$(CoreDir)0Harmony.dll;$(CoreDir)SemanticVersioning.dll;$(CoreDir)BepInEx.Core.dll;$(CoreDir)BepInEx.Unity.IL2CPP.dll;$(CoreDir)BepInEx.Unity.Common.dll;$(CoreDir)Il2CppInterop.Runtime.dll;$(CoreDir)Il2CppInterop.Common.dll" Private="false" />
+        <Reference Include="$(SptDir)SPTushonka.Common.dll;$(SptDir)SPTushonka.Reflection.dll" Private="false" />
+    </ItemGroup>
+</Project>
